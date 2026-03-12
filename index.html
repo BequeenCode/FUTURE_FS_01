@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Basic SEO -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name | Full Stack Developer</title>
+  <meta
+    name="description"
+    content="Personal portfolio of Your Name, an international full stack web developer building modern, scalable web applications."
+  />
+  <meta
+    name="keywords"
+    content="Your Name, Full Stack Developer, Web Developer, Portfolio, JavaScript, React, Node.js"
+  />
+  <meta name="author" content="Your Name" />
+
+  <!-- Open Graph (Social Sharing) -->
+  <meta property="og:title" content="Your Name | Full Stack Developer" />
+  <meta
+    property="og:description"
+    content="Explore the portfolio of Your Name – full stack developer building modern, global-ready web experiences."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://your-portfolio-domain.com" />
+  <meta property="og:image" content="https://your-portfolio-domain.com/preview.jpg" />
+
+  <!-- Favicon (optional) -->
+  <link rel="icon" href="favicon.ico" type="image/x-icon" />
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Icons (Font Awesome) -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Skip link for accessibility -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Header & Navigation -->
+  <header class="header">
+    <div class="container header__inner">
+      <div class="logo" aria-label="Personal logo">YN</div>
+      <nav class="nav" aria-label="Primary navigation">
+        <button class="nav__toggle" aria-label="Toggle navigation menu">
+          <span class="nav__toggle-line"></span>
+          <span class="nav__toggle-line"></span>
+        </button>
+        <ul class="nav__links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section id="hero" class="hero" aria-labelledby="hero-heading">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="hero__eyebrow">Available for international opportunities</p>
+          <h1 id="hero-heading" class="hero__title">
+            Hi, I'm <span class="hero__accent">Your Name</span>
+          </h1>
+          <p class="hero__subtitle">Full Stack Web Developer</p>
+          <p class="hero__description">
+            I build modern, performant, and accessible web applications for a global audience.
+            I enjoy turning complex ideas into elegant digital experiences.
+          </p>
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary">View My Work</a>
+            <a href="#contact" class="btn btn--ghost">Let’s Collaborate</a>
+          </div>
+        </div>
+        <div class="hero__image-wrapper">
+            <img
+              src="126724027.jpeg"
+              alt="Portrait of a female full stack web developer"
+              class="hero__image"
+            />
+          </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section" aria-labelledby="about-heading">
+      <div class="container section__inner section__inner--split">
+        <div>
+          <h2 id="about-heading" class="section__title">About Me</h2>
+          <p class="section__subtitle">
+            A globally minded developer passionate about building impactful digital products.
+          </p>
+        </div>
+        <div class="section__content">
+          <p>
+            I am a full stack web developer with a strong focus on clean architecture,
+            intuitive user experiences, and scalable solutions. I enjoy collaborating with
+            international teams and adapting products for different cultures and markets.
+          </p>
+          <p>
+            My expertise covers modern JavaScript frameworks, RESTful APIs, and cloud-ready
+            architectures. I care deeply about code quality, performance, and accessibility,
+            ensuring that my work is inclusive and usable by people worldwide.
+          </p>
+          <p>
+            When I’m not coding, I explore new technologies, contribute to open-source, and
+            learn more about design and product thinking to build well-rounded solutions.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section section--alt" aria-labelledby="skills-heading">
+      <div class="container">
+        <h2 id="skills-heading" class="section__title">Skills</h2>
+        <p class="section__subtitle">
+          A versatile toolbox for modern, full stack web development.
+        </p>
+
+        <div class="skills-grid" role="list">
+          <!-- Each card represents a skill group or technology -->
+          <article class="card skill-card" role="listitem">
+            <div class="skill-card__icon" aria-hidden="true">
+              <i class="fa-solid fa-code"></i>
+            </div>
+            <h3 class="skill-card__title">Frontend</h3>
+            <p class="skill-card__body">
+              HTML5, CSS3, JavaScript (ES6+), TypeScript, React, Next.js, Responsive &amp; Accessible UI.
+            </p>
+          </article>
+
+          <article class="card skill-card" role="listitem">
+            <div class="skill-card__icon" aria-hidden="true">
+              <i class="fa-solid fa-server"></i>
+            </div>
+            <h3 class="skill-card__title">Backend</h3>
+            <p class="skill-card__body">
+              Node.js, Express, REST APIs, MongoDB, PostgreSQL, authentication, and security best practices.
+            </p>
+          </article>
+
+          <article class="card skill-card" role="listitem">
+            <div class="skill-card__icon" aria-hidden="true">
+              <i class="fa-solid fa-screwdriver-wrench"></i>
+            </div>
+            <h3 class="skill-card__title">Tools &amp; Workflow</h3>
+            <p class="skill-card__body">
+              Git &amp; GitHub, Docker, CI/CD basics, testing, Agile collaboration, and international teamwork.
+            </p>
+          </article>
+
+          <article class="card skill-card" role="listitem">
+            <div class="skill-card__icon" aria-hidden="true">
+              <i class="fa-solid fa-globe"></i>
+            </div>
+            <h3 class="skill-card__title">Global Mindset</h3>
+            <p class="skill-card__body">
+              Building multilingual-ready interfaces, considering different time zones, cultures, and accessibility needs.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section" aria-labelledby="projects-heading">
+      <div class="container">
+        <h2 id="projects-heading" class="section__title">Projects</h2>
+        <p class="section__subtitle">
+          Selected work that reflects my skills and interest in building real-world solutions.
+        </p>
+
+        <div class="projects-grid" role="list">
+          <!-- Project 1 -->
+          <article class="card project-card" role="listitem">
+            <div class="project-card__body">
+              <h3 class="project-card__title">Global E‑Commerce Dashboard</h3>
+              <p class="project-card__description">
+                A responsive dashboard for monitoring international sales, orders, and customer behavior
+                across multiple regions and currencies.
+              </p>
+              <p class="project-card__stack">
+                <strong>Tech:</strong> React, TypeScript, Node.js, Express, MongoDB, Chart.js
+              </p>
+            </div>
+            <div class="project-card__footer">
+              <a
+                href="https://example.com/demo-ecommerce"
+                class="project-card__link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Live Demo
+              </a>
+              <a
+                href="https://github.com/your-username/ecommerce-dashboard"
+                class="project-card__link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="card project-card" role="listitem">
+            <div class="project-card__body">
+              <h3 class="project-card__title">International Portfolio Template</h3>
+              <p class="project-card__description">
+                A modern, SEO‑friendly portfolio template designed for developers applying to global
+                internships and remote roles.
+              </p>
+              <p class="project-card__stack">
+                <strong>Tech:</strong> HTML, CSS, JavaScript, EmailJS
+              </p>
+            </div>
+            <div class="project-card__footer">
+              <a
+                href="https://example.com/demo-portfolio"
+                class="project-card__link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Live Demo
+              </a>
+              <a
+                href="https://github.com/your-username/international-portfolio"
+                class="project-card__link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="card project-card" role="listitem">
+            <div class="project-card__body">
+              <h3 class="project-card__title">Real‑Time Collaboration Board</h3>
+              <p class="project-card__description">
+                A kanban-style collaboration tool where distributed teams can organize tasks, track
+                progress, and communicate in real time.
+              </p>
+              <p class="project-card__stack">
+                <strong>Tech:</strong> React, Node.js, WebSockets, Tailwind CSS
+              </p>
+            </div>
+            <div class="project-card__footer">
+              <a
+                href="https://example.com/demo-collaboration"
+                class="project-card__link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Live Demo
+              </a>
+              <a
+                href="https://github.com/your-username/realtime-board"
+                class="project-card__link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section--alt" aria-labelledby="contact-heading">
+      <div class="container section__inner section__inner--split">
+        <div>
+          <h2 id="contact-heading" class="section__title">Contact</h2>
+          <p class="section__subtitle">
+            Let’s talk about internships, freelance work, or global collaborations.
+          </p>
+          <p class="section__content">
+            I am open to remote and on-site opportunities worldwide. Feel free to reach out using the
+            form, and I will respond as soon as possible.
+          </p>
+        </div>
+
+        <!-- Contact form wired to EmailJS in script.js -->
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name">Name<span aria-hidden="true">*</span></label>
+            <input
+              type="text"
+              id="name"
+              name="from_name"
+              placeholder="Your full name"
+              required
+              aria-required="true"
+            />
+            <small class="form-error" data-error-for="name"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email<span aria-hidden="true">*</span></label>
+            <input
+              type="email"
+              id="email"
+              name="reply_to"
+              placeholder="you@example.com"
+              required
+              aria-required="true"
+            />
+            <small class="form-error" data-error-for="email"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message<span aria-hidden="true">*</span></label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              placeholder="Tell me about your project, internship, or idea."
+              required
+              aria-required="true"
+            ></textarea>
+            <small class="form-error" data-error-for="message"></small>
+          </div>
+
+          <button type="submit" class="btn btn--primary contact-form__button">
+            Send Message
+          </button>
+
+          <!-- Area where JS will show feedback (success / error) -->
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__text">
+        &copy; <span id="year"></span> Your Name. All rights reserved.
+      </p>
+      <div class="footer__social" aria-label="Social links">
+        <a
+          href="https://www.linkedin.com/in/your-linkedin"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="LinkedIn profile"
+        >
+          <i class="fa-brands fa-linkedin"></i>
+        </a>
+        <a
+          href="https://github.com/your-username"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub profile"
+        >
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <a
+          href="mailto:you@example.com"
+          aria-label="Send me an email"
+        >
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- EmailJS SDK (CDN) -->
+  <script
+    type="text/javascript"
+    src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"
+  ></script>
+
+  <!-- Main Script -->
+  <script src="script.js"></script>
+</body>
+</html>
