@@ -2,9 +2,9 @@
 
 // Replace these with your actual EmailJS values.
 // You get them from the EmailJS dashboard after creating a service + template.
-const EMAILJS_SERVICE_ID = "your_service_id";
-const EMAILJS_TEMPLATE_ID = "your_template_id";
-const EMAILJS_PUBLIC_KEY = "your_public_key";
+const EMAILJS_SERVICE_ID = "enuti_123";
+const EMAILJS_TEMPLATE_ID = "template_43r3j8l";
+const EMAILJS_PUBLIC_KEY = "D1O-rfTxCTDjC5S2h";
 
 // Initialize EmailJS as soon as the script loads
 // This is required before calling emailjs.send or emailjs.sendForm.
@@ -21,6 +21,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const yearSpan = document.getElementById("year");
   const form = document.getElementById("contact-form");
   const formStatus = document.getElementById("form-status");
+  const timeInput = document.getElementById("time");
   const navToggle = document.querySelector(".nav__toggle");
   const navLinks = document.querySelector(".nav__links");
 
@@ -117,6 +118,17 @@ document.addEventListener("DOMContentLoaded", () => {
       if (!isValid) {
         setFormStatus("Please correct the highlighted fields.", "error");
         return;
+      }
+
+      // Populate {{time}} for your EmailJS template
+      if (timeInput) {
+        timeInput.value = new Date().toLocaleString(undefined, {
+          year: "numeric",
+          month: "short",
+          day: "2-digit",
+          hour: "2-digit",
+          minute: "2-digit",
+        });
       }
 
       // Prevent duplicate submissions
